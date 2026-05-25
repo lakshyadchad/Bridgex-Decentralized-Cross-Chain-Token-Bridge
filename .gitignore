@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+coverage/
+artifacts/
+cache/
+.env
+.env.local
+.venv/
+.npm-cache/
+.hardhat-appdata/
+.hardhat-localappdata/
+__pycache__/
+*.log
+.DS_Store
+frontend/.vite/
+backend/tmp/

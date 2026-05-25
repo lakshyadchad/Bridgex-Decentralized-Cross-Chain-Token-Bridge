@@ -1,0 +1,23 @@
+{
+  "name": "bridgex",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BridgeX decentralized cross-chain token bridge monorepo.",
+  "workspaces": [
+    "contracts",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "test": "npm run test --workspace contracts && npm run test --workspace backend",
+    "lint": "npm run lint --workspace frontend",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "caniuse-lite": "^1.0.30001793",
+    "lodash": "^4.17.21",
+    "viem": "^2.50.4"
+  }
+}
